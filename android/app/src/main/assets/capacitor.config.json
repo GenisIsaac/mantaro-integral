@@ -1,9 +1,0 @@
-{
-	"appId": "pe.mantaro.integral",
-	"appName": "Mantaro Integral",
-	"webDir": "www",
-	"backgroundColor": "#F9FAFB",
-	"android": {
-		"allowMixedContent": false
-	}
-}
