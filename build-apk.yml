@@ -1,0 +1,60 @@
+name: Compilar APK
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Instalar dependencias
+        run: npm install --no-audit --no-fund
+
+      - name: Armar la carpeta dist (solo el celular del demo)
+        run: npm run build
+
+      - name: Crear el proyecto Android
+        run: npx cap add android
+
+      - name: Firebase (google-services.json)
+        env:
+          GOOGLE_SERVICES_JSON: ${{ secrets.GOOGLE_SERVICES_JSON }}
+        run: |
+          # Usa el archivo del repositorio (firebase/google-services.json). Si defines el secreto GOOGLE_SERVICES_JSON, tiene prioridad.
+          if [ -n "$GOOGLE_SERVICES_JSON" ]; then
+            echo "$GOOGLE_SERVICES_JSON" | base64 -d > android/app/google-services.json
+          elif [ -f firebase/google-services.json ]; then
+            cp firebase/google-services.json android/app/google-services.json
+          else
+            echo "::warning::No hay google-services.json: el APK se genera, pero sin notificaciones push."
+          fi
+
+      - name: Logo de la app (ícono y pantalla de inicio)
+        run: cp -r resources/android/res/. android/app/src/main/res/
+
+      - name: Permiso de notificaciones (Android 13+)
+        run: |
+          sed -i 's|<application|<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />\n    <application|' android/app/src/main/AndroidManifest.xml
+
+      - name: Sincronizar y compilar
+        run: |
+          npx cap sync android
+          cd android && chmod +x gradlew && ./gradlew assembleDebug
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mantaro-integral-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
