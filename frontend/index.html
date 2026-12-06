@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#2E7D32" />
+  <title>Mantaro Integral · Diseño de producto</title>
+  <meta name="description" content="Diseño de producto de Mantaro Integral, PWA agrícola offline-first multicultivo para pequeños productores del Valle del Mantaro." />
+  <link rel="stylesheet" href="app.css" />
+  <link rel="stylesheet" href="../demo-jurado/showcase.css" />
+</head>
+<body class="board">
+  <a class="skip" href="#pantallas">Ir a las pantallas</a>
+
+  <div class="board-wrap">
+    <header class="board-top">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 20h10"/>
+            <path d="M10 20c5.5-2.5.8-6.4 3-10"/>
+            <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8Z"/>
+            <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2Z"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Mantaro Integral</span>
+          <span class="brand__tag">Asistente agrícola de bolsillo · Valle del Mantaro</span>
+        </span>
+      </div>
+
+      <a class="ui-btn ui-btn--primary" href="../demo-jurado/demo.html">
+        Abrir demo navegable
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6"/>
+        </svg>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="kicker">Diseño de producto · PWA offline-first multicultivo</p>
+          <h1>Tres cultivos. Una sola forma de trabajar.</h1>
+          <p class="hero__lead">
+            Papa Yungay, Papa Canchán y Maíz viven en el mismo bolsillo. Inicio responde
+            qué hacer ahora, Mis Lotes guarda la historia de cada cultivo y Vender conecta
+            el precio, el pasaporte y los compradores. Una acción principal por pantalla,
+            pensada para usarse con una mano y con poca señal.
+          </p>
+          <div class="hero__meta" aria-label="Decisiones principales">
+            <span class="pill">3 cultivos</span>
+            <span class="pill">360 × 640</span>
+            <span class="pill">Texto base 18 px</span>
+            <span class="pill">Toques de 56 px</span>
+            <span class="pill">Funciona sin señal</span>
+            <span class="pill">Contraste AA</span>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <span class="hero-card__label">Regla de oro</span>
+          <p class="hero-card__quote">“Una sola acción principal por pantalla.”</p>
+          <ul class="hero-card__list">
+            <li>
+              <span class="hero-card__check" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              Elige el cultivo y registra en 3 pasos.
+            </li>
+            <li>
+              <span class="hero-card__check" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              Si no hay señal, se guarda en el celular.
+            </li>
+            <li>
+              <span class="hero-card__check" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              El QR y los eventos siguen disponibles offline.
+            </li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="flow" aria-label="Los tres momentos del cultivo">
+        <article class="flow-step">
+          <span class="flow-step__num">1</span>
+          <div>
+            <h2>Antes</h2>
+            <p>Clima, recomendación de helada y compra de semillas en grupo.</p>
+          </div>
+        </article>
+        <article class="flow-step">
+          <span class="flow-step__num">2</span>
+          <div>
+            <h2>Durante</h2>
+            <p>Registro por cultivo, alertas, fotos y transporte compartido.</p>
+          </div>
+        </article>
+        <article class="flow-step">
+          <span class="flow-step__num">3</span>
+          <div>
+            <h2>Después</h2>
+            <p>Precio, pasaporte con QR y compradores interesados.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="sistema-visual">
+        <div class="section__head">
+          <div>
+            <p class="kicker">Sistema visual</p>
+            <h2 id="sistema-visual">Grande, claro y sin sorpresas.</h2>
+          </div>
+          <p class="section__desc">
+            Tipografía del sistema, contraste AA y áreas táctiles de 56 px. Sin degradados,
+            sin sombras complejas, sin gestos ocultos. Los iconos son lineales y siempre van
+            acompañados de texto.
+          </p>
+        </div>
+
+        <div class="sys-grid">
+          <div class="panel">
+            <p class="panel__label">Color</p>
+            <div class="swatches">
+              <div class="swatch">
+                <span class="swatch__color" style="background:#2E7D32"></span>
+                <span class="swatch__name">Verde agro</span>
+                <span class="swatch__hex">#2E7D32</span>
+              </div>
+              <div class="swatch">
+                <span class="swatch__color" style="background:#F9FAFB"></span>
+                <span class="swatch__name">Fondo</span>
+                <span class="swatch__hex">#F9FAFB</span>
+              </div>
+              <div class="swatch">
+                <span class="swatch__color" style="background:#111827"></span>
+                <span class="swatch__name">Texto</span>
+                <span class="swatch__hex">#111827</span>
+              </div>
+              <div class="swatch">
+                <span class="swatch__color" style="background:#16A34A"></span>
+                <span class="swatch__name">Éxito</span>
+                <span class="swatch__hex">#16A34A</span>
+              </div>
+              <div class="swatch">
+                <span class="swatch__color" style="background:#F59E0B"></span>
+                <span class="swatch__name">Advertencia</span>
+                <span class="swatch__hex">#F59E0B</span>
+              </div>
+              <div class="swatch">
+                <span class="swatch__color" style="background:#DC2626"></span>
+                <span class="swatch__name">Peligro</span>
+                <span class="swatch__hex">#DC2626</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <p class="panel__label">Tipografía</p>
+            <div class="type-sample">
+              <span class="type-sample__big">Hola, Juan</span>
+              <span class="type-sample__meta">Título 24 px · bold</span>
+            </div>
+            <div class="type-sample">
+              <span class="type-sample__body">Papa Yungay está en cultivo.</span>
+              <span class="type-sample__meta">Cuerpo 18 px · interlínea 1.5</span>
+            </div>
+            <div class="type-sample">
+              <span class="type-sample__small">Camión compartido a Lima. Salida: mañana.</span>
+              <span class="type-sample__meta">Secundario 15 px</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <p class="panel__label">Toque y forma</p>
+            <div class="touch-row">
+              <span class="touch-demo">56<br />× 56</span>
+              <p>
+                Áreas táctiles mínimas de 56 px. Botones grandes, de ancho completo
+                y con ícono + texto.
+              </p>
+            </div>
+            <div class="radius-row">
+              <span class="radius-chip">Botón principal</span>
+              <span class="radius-note">Radio 14 px · alto 56 px</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pantallas" aria-labelledby="tres-pantallas">
+        <div class="section__head">
+          <div>
+            <p class="kicker">01 · Las tres pantallas</p>
+            <h2 id="tres-pantallas">Todo lo importante, a la vista.</h2>
+          </div>
+          <p class="section__desc">
+            Inicio responde “¿qué hago ahora?”. Mis Lotes cuenta la historia de cada cultivo.
+            Vender muestra precio, pasaporte y compradores. La barra inferior tiene
+            exactamente tres destinos.
+          </p>
+        </div>
+
+        <div class="screens">
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill">Normal</span>
+              <span class="device-card__num">01</span>
+            </div>
+            <div class="phone-slot" data-screen="home" data-state="normal"></div>
+            <figcaption>
+              <strong>Inicio</strong> — Saludo, clima con alerta de helada, los tres cultivos
+              activos, compra de semillas en grupo y un único botón grande para registrar.
+            </figcaption>
+          </figure>
+
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill">Normal</span>
+              <span class="device-card__num">02</span>
+            </div>
+            <div class="phone-slot" data-screen="lote" data-state="normal"></div>
+            <figcaption>
+              <strong>Mis Lotes</strong> — Selector de cultivo, “Buscar transporte compartido”
+              visible y una línea de tiempo con alerta, foto, insumo, riego y siembra.
+            </figcaption>
+          </figure>
+
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill">Normal</span>
+              <span class="device-card__num">03</span>
+            </div>
+            <div class="phone-slot" data-screen="vender" data-state="normal"></div>
+            <figcaption>
+              <strong>Vender</strong> — Selector de cultivo, tendencia de 7 días, precio grande,
+              QR del pasaporte y una sola acción para buscar comprador.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="estados">
+        <div class="section__head">
+          <div>
+            <p class="kicker">02 · Estados que dan confianza</p>
+            <h2 id="estados">Cuando no hay señal o algo falla.</h2>
+          </div>
+          <p class="section__desc">
+            Los mensajes son tranquilos y explican qué pasa. “Guardando...” siempre
+            termina en “✓ Registrado”: nunca hay un spinner infinito.
+          </p>
+        </div>
+
+        <div class="states-grid">
+          <figure class="state-card">
+            <div class="state-card__label"><span class="dot dot--muted"></span> Sin conexión</div>
+            <div class="slot-mini"><div class="phone-slot" data-screen="home" data-state="offline"></div></div>
+            <figcaption><strong>Sin señal, todo sigue.</strong> Los registros quedan en el celular y se envían después.</figcaption>
+          </figure>
+
+          <figure class="state-card">
+            <div class="state-card__label"><span class="dot"></span> Confirmación</div>
+            <div class="slot-mini"><div class="phone-slot" data-screen="home" data-state="success"></div></div>
+            <figcaption><strong>✓ Registrado durante 2 s.</strong> El aviso verde no tapa la acción principal.</figcaption>
+          </figure>
+
+          <figure class="state-card">
+            <div class="state-card__label"><span class="dot dot--danger"></span> Error</div>
+            <div class="slot-mini"><div class="phone-slot" data-screen="home" data-state="error"></div></div>
+            <figcaption><strong>No se pudo guardar.</strong> El botón Reintentar ocupa 56 px y vuelve a intentar.</figcaption>
+          </figure>
+
+          <figure class="state-card">
+            <div class="state-card__label"><span class="dot dot--warn"></span> Último precio</div>
+            <div class="slot-mini"><div class="phone-slot" data-screen="vender" data-state="offline"></div></div>
+            <figcaption><strong>“Último precio guardado”.</strong> El QR del pasaporte sigue visible sin internet.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="interacciones">
+        <div class="section__head">
+          <div>
+            <p class="kicker">03 · Cuatro hojas clave</p>
+            <h2 id="interacciones">La información aparece sin perder el hilo.</h2>
+          </div>
+          <p class="section__desc">
+            Cuatro hojas grandes, con ícono + texto y cierre siempre visible. Registrar
+            toma 3 pasos: cultivo, evento y detalles. Ningún gesto escondido.
+          </p>
+        </div>
+
+        <div class="interaction-grid">
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill state-pill--warn">Alerta</span>
+              <span class="device-card__num">A</span>
+            </div>
+            <div class="phone-slot" data-screen="home" data-state="tip"></div>
+            <figcaption>
+              <strong>Recomendación de helada</strong> — Desde el clima o desde la alerta del
+              lote. Tres pasos concretos y un botón “Entendido”.
+            </figcaption>
+          </figure>
+
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill">Registro</span>
+              <span class="device-card__num">B</span>
+            </div>
+            <div class="phone-slot" data-screen="home" data-state="register"></div>
+            <figcaption>
+              <strong>Registro paso a paso</strong> — “Sembré”, “Apliqué insumo”, “Regué” y
+              “Coseché”. El paso 3 pide insumo/actividad y cantidad.
+            </figcaption>
+          </figure>
+
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill state-pill--ok">Pasaporte</span>
+              <span class="device-card__num">C</span>
+            </div>
+            <div class="phone-slot" data-screen="vender" data-state="passport"></div>
+            <figcaption>
+              <strong>Pasaporte digital</strong> — QR y trazabilidad completa: lote, siembra,
+              cosecha, insumos y alertas. Se puede mostrar sin señal.
+            </figcaption>
+          </figure>
+
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill">Compradores</span>
+              <span class="device-card__num">D</span>
+            </div>
+            <div class="phone-slot" data-screen="vender" data-state="buyers"></div>
+            <figcaption>
+              <strong>Compradores y transporte</strong> — Ofertas claras y el camión compartido
+              a Lima: salida mañana y costo por kilo.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="nuevos-flujos" aria-labelledby="nuevos-flujos-title">
+        <div class="section__head">
+          <div>
+            <p class="kicker">04 · Cinco flujos nuevos</p>
+            <h2 id="nuevos-flujos-title">Comprar, viajar y cerrar con confianza.</h2>
+          </div>
+          <p class="section__desc">
+            Compra colectiva, transporte compartido, ajustes de inclusión, alerta por
+            WhatsApp y confirmación de venta. Todos usan el mismo lenguaje visual:
+            verde, letra grande y botones de 56 px.
+          </p>
+        </div>
+
+        <div class="flow-grid">
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill">Compra en grupo</span>
+              <span class="device-card__num">E</span>
+            </div>
+            <div class="phone-slot" data-screen="home" data-state="collective"></div>
+            <figcaption>
+              <strong>Detalle de compra colectiva</strong> — Progreso de 35 de 40 sacos,
+              agricultores que ya se unieron y pago claro de S/ 82.00.
+            </figcaption>
+          </figure>
+
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill state-pill--ok">Transporte</span>
+              <span class="device-card__num">F</span>
+            </div>
+            <div class="phone-slot" data-screen="lote" data-state="transport"></div>
+            <figcaption>
+              <strong>Detalle de transporte compartido</strong> — Ruta Chupaca → Lima,
+              ahorro visible de S/ 0.25 a S/ 0.10 por kilo y reserva de espacio.
+            </figcaption>
+          </figure>
+
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill state-pill--warn">Inclusión</span>
+              <span class="device-card__num">G</span>
+            </div>
+            <div class="phone-slot" data-screen="home" data-state="settings"></div>
+            <figcaption>
+              <strong>Ajustes de inclusión</strong> — Idioma quechua/español, letra normal
+              o grande y alertas por WhatsApp en un mismo lugar.
+            </figcaption>
+          </figure>
+
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill state-pill--ok">WhatsApp</span>
+              <span class="device-card__num">H</span>
+            </div>
+            <div class="phone-slot" data-screen="whatsapp"></div>
+            <figcaption>
+              <strong>Alerta por WhatsApp</strong> — El bot avisa de la helada y ofrece
+              respuestas rápidas: “1. Cómo proteger” y “2. Ignorar”.
+            </figcaption>
+          </figure>
+
+          <figure class="device-card">
+            <div class="device-card__top">
+              <span class="state-pill">Venta cerrada</span>
+              <span class="device-card__num">I</span>
+            </div>
+            <div class="phone-slot" data-screen="vender" data-state="sale"></div>
+            <figcaption>
+              <strong>Confirmación de venta</strong> — “¡Trato cerrado con Restaurante
+              El Huerto!”, condiciones claras y botón para descargar el contrato.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="decisiones">
+        <div class="section__head">
+          <div>
+            <p class="kicker">05 · Decisiones de diseño</p>
+            <h2 id="decisiones">Menos opciones, más confianza.</h2>
+          </div>
+          <p class="section__desc">
+            Cada decisión reduce una carga: menos texto que leer, menos lugares donde
+            perderse y menos incertidumbre cuando la señal falla.
+          </p>
+        </div>
+
+        <div class="decisions">
+          <article class="decision">
+            <span class="decision__num">01</span>
+            <h3>Multicultivo sin ruido</h3>
+            <p>Un selector claro en Mis Lotes y Vender. Cada cultivo conserva su historial y su pasaporte.</p>
+          </article>
+          <article class="decision">
+            <span class="decision__num">02</span>
+            <h3>Una acción principal</h3>
+            <p>El botón verde es siempre lo siguiente que puede hacer: registrar o buscar comprador.</p>
+          </article>
+          <article class="decision">
+            <span class="decision__num">03</span>
+            <h3>Offline sin angustia</h3>
+            <p>“Guardado en tu celular. Se enviará cuando tengas señal.” La app nunca hace sentir que se perdió algo.</p>
+          </article>
+          <article class="decision">
+            <span class="decision__num">04</span>
+            <h3>Registro en 3 pasos</h3>
+            <p>Cultivo, evento y detalles. Sin formularios largos ni campos que no corresponden al cultivo.</p>
+          </article>
+          <article class="decision">
+            <span class="decision__num">05</span>
+            <h3>Comprar y viajar juntos</h3>
+            <p>Compra de semillas en grupo y transporte compartido a Lima, con costos visibles antes de decidir.</p>
+          </article>
+          <article class="decision">
+            <span class="decision__num">06</span>
+            <h3>El pasaporte nace del registro</h3>
+            <p>Cada evento alimenta la trazabilidad. El comprador ve de dónde viene el producto y cómo se cuidó.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta-band" aria-labelledby="cta-demo">
+        <div>
+          <p class="kicker">Prototipo navegable</p>
+          <h2 id="cta-demo">Probar los 3 tabs, los 3 cultivos y las 4 hojas.</h2>
+          <p>
+            Abre el demo y toca Inicio, Mis Lotes y Vender. Cambia de cultivo, registra un
+            evento, abre el pasaporte, busca comprador y prueba el modo sin conexión o el error.
+          </p>
+        </div>
+        <a class="ui-btn ui-btn--light" href="../demo-jurado/demo.html">
+          Abrir demo
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </a>
+      </section>
+    </main>
+
+    <footer class="board-foot">
+      Mantaro Integral · Diseño de producto para el Valle del Mantaro · Datos de ejemplo.
+      Los mockups están a escala 360 × 640 px y usan el sistema visual de la app.
+    </footer>
+  </div>
+
+  <noscript>
+    <p style="padding: 16px; background: #FFF7E6; border-top: 1px solid #F59E0B; color: #5B3A00; font-size: 14px;">
+      Activa JavaScript para ver los mockups de la app y abrir el demo navegable.
+    </p>
+  </noscript>
+
+  <script src="app.js"></script>
+  <script src="push.js"></script>
+</body>
+</html>
