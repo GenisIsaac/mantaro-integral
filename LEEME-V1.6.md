@@ -1,2 +1,0 @@
-# Mantaro Integral 1.6
-Listados, detalles y reserva en panel inferior; historial seleccionable; ofertas con contacto si está disponible. Se conserva el backend existente. No se inventan precios de referencia ni teléfonos reales. Los ahorros aparecen cuando la consulta devuelve un precio de referencia. No se cambian políticas RLS. La demo local usa datos ilustrativos y no envía mensajes. No se ha compilado Android ni probado Supabase. El envío de ofertas desde el detalle no se implementó; se conserva publicación de cosecha.
