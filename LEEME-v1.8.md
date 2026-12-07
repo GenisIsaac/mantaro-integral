@@ -1,6 +1,0 @@
-# Mantaro Integral 1.8
-1. En Supabase SQL Editor ejecutar `supabase/actualizacion-v1.8.sql` y después, en otra consulta, `supabase/actualizacion-v1.8-parte2.sql`. No borra usuarios. Conserva push v1.7.
-2. Compilar con GitHub Actions e instalar APK. Para web publicar frontend y demo-jurado (no publicar secretos ni SQL).
-3. Mis Lotes > Registrar actividad: Por sembrar → Sembré → Confirmé crecimiento → Confirmé listo para cosechar → Coseché. No se avanza por fecha. Insumos y riego disponibles antes de cosechar. Fotos en cualquier etapa, hasta 5 MB; galería de Android o selector web. Marcar Mostrar en mi pasaporte para incluir foto en pasaporte del propietario. Bucket privado; no se implementó acceso externo a fotos por QR ni captura directa de cámara.
-4. Laboratorio: modo conectado con usuario registrado y perfil completo; aviso DEMO solo para sí mismo, cada 30 segundos, sin WhatsApp. Modo simulado permite probar sin Supabase; no envía push real. Para push real iniciar sesión en Android con la misma cuenta, permitir notificaciones y esperar cron.
-5. Pruebas: sintaxis JS y ZIP; SQL no ejecutado en servidor, APK no compilado ni probado en dispositivo. Los estados nuevos requieren ambos SQL. Los estados existentes no se migran automáticamente. WhatsApp sigue sujeto a restricción Meta.
