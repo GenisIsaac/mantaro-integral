@@ -1,0 +1,6 @@
+# Mantaro Integral 1.9
+Subir el contenido de este ZIP a la raíz del repositorio (incluida .github). En Settings > Pages elegir main / (root). Actions > Build APK genera el APK debug. La URL se calcula automáticamente desde GITHUB_REPOSITORY; si usa dominio personalizado, crear variable de repositorio PASSPORT_URL con la URL HTTPS completa a pasaporte.html. Para compilación local ejecutar scripts/configure-passport.py con GITHUB_REPOSITORY definido.
+
+Supabase: si faltan mejoras v1.8, ejecutar actualizacion-v1.8.sql primero y después los tres v1.9-01,02,03 por separado. No borrar datos. Desplegar passport-photos con verificación JWT desactivada (supabase functions deploy passport-photos --no-verify-jwt). La función valida el token y solo firma fotos marcadas para compartir. Mantener crop-photos privado. El RPC get_crop_passport existente debe estar disponible para anon. El enlace es público para quien conozca el token; no publicar tokens en sitios abiertos sin consentimiento. El demo simulado no genera enlaces de cultivos reales.
+
+Prueba: abrir laboratorio conectado, iniciar sesión, Vender > Pasaporte, escanear con otro teléfono. Verificar lote, datos y fotos autorizadas. Probar eventos demo y ciclo agrícola. El APK no está compilado en este paquete; GitHub Actions lo genera. No se ha probado contra Supabase desplegado.

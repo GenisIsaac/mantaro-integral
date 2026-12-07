@@ -1,0 +1,10 @@
+project_id = "uzgmotzvdhvmpujjrggb"
+[functions.push]
+verify_jwt = false
+[functions.clima-cron]
+verify_jwt = false
+[functions.whatsapp-send]
+verify_jwt = false
+
+[functions.passport-photos]
+verify_jwt = false
